@@ -1,0 +1,28 @@
+{
+  "name": "simple-blog-backend",
+  "version": "1.0.0",
+  "description": "Simple blog system backend with users, posts, comments (Node.js + Express + Postgres)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "create-db": "node scripts/create_db.js",
+    "init-db": "node scripts/init_db.js",
+    "smoke-test": "node scripts/smoke_test.js",
+    "frontend:dev": "npm --prefix frontend/react-app run dev",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0",
+    "jsonwebtoken": "^9.0.0",
+    "pg": "^8.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22",
+    "jest": "^29.0.0",
+    "supertest": "^6.3.0"
+  }
+}
